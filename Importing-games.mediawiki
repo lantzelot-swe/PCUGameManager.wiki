@@ -1,0 +1,9 @@
+It's easy to import already existing carousels into the database. The directory selected for import must have the following structure:
+
+
+ |-importfolder
+     |
+     |-games
+         |-covers
+         |-games
+         |-screens
