@@ -1,0 +1,3 @@
+The pcusb.db file contains all information about the games. It also holds the different game views. The pcusb.db file can be deleted, the game manager will create an empty database if the file is missing.
+
+You can create a backup of the database and all covers, screens and game files whenever you want with the “backup db” menu option. The backups are saved in the backup folder. A backup can also be restored from there easily with the “Restore backup…” menu option. You can also delete all games from the database with the “Delete all games” menu option. Before deleting a backup will be created. When deleting all games, the defined game views will be kept.
