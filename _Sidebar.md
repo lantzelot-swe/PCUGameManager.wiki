@@ -1,3 +1,3 @@
-* [Test](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
-  * [Test2](https://github.com/lantzelot-swe/PCUGameManager/wiki/TEst)
+* [PCU Game manager](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
+  * [Files and folder structure](https://github.com/lantzelot-swe/PCUGameManager/wiki/Files-and-folder-structure)
   * [Test3](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
