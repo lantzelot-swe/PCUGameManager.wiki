@@ -3,5 +3,5 @@
   * [Database management](https://github.com/lantzelot-swe/PCUGameManager/wiki/Database-management)
   * [Game Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Game-Views)
   * [Scraper](https://github.com/lantzelot-swe/PCUGameManager/wiki/Scraper)
-  * [Importing games](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
-  * [Exporting games](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
+  * [Importing games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Importing-games)
+  * [Exporting games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Exporting-games)
