@@ -3,3 +3,5 @@ PCUGameManager holds game information in an SQLite database, the pcusb.db file. 
 A backup folder is also created when a backup of the database is created. Each backup gets a separate folder named by the date and time it was created.
 
 The file pcusb.log contains debug logging and is useful to include when reporting bugs.
+
+The file PCUGameManager.exe is the main application executable. New releases are published [here](https://github.com/lantzelot-swe/PCUGameManager/releases).  There is a menu option for checking if there are later versions available in the help menu. It's only this exe file that needs to be replaced when upgrading the application.
