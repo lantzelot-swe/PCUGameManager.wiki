@@ -5,4 +5,4 @@ A backup folder is also created when a backup of the database is created. Each b
 The file pcusb.log contains debug logging and is useful to include when reporting bugs.
 
 ## Upgrading to a later version
-The file PCUGameManager.exe is the main application executable. New releases are published [here](https://github.com/lantzelot-swe/PCUGameManager/releases).  There is a menu option for checking if there are later versions available in the help menu. It's only this exe file that needs to be replaced when upgrading the application.
+The file PcuGameManager.exe is the main application executable. New releases are published [here](https://github.com/lantzelot-swe/PCUGameManager/releases).  There is a menu option for checking if there are later versions available in the help menu. It's only this exe file that needs to be replaced when upgrading the application.
