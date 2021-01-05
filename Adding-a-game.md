@@ -1,0 +1,20 @@
+A new game entry can be added by the "Add new game" menu option. The game must have a unique title, a cover image, screenshots and a game file before it can be saved in the database. 
+
+The easiest way to get all game information is to use the scraper. Mobygames have more than 5000 C64 games and almost 500 Vic-20 games to choose from. Use the "Scrape..." button and follow the information to import the game information. 
+
+The fields for the different information is limited in the carousel. The description field manage to show around 510 characters for example. The game tool warns if the limit is exceeded, but it will not cut the text at this size. You need to manually edit the description to fit nicely in the carousel.
+
+## Screenshots
+You can add screenshots by selecting them in the scraper, drag and drop from a file explorer to the screenshot fields or by selecting in a file selector by triggering the "..." button under the screenshot field. When the screenshot is added the size will be shown under it. Once the game is saved the screenshot will be resized to 320x200 size, since this is a requirement for the carousel.
+### Crop a screenshot
+You can choose to crop the image by clicking on the yellow warning icon if the size of the screenshot is bigger than 320x200. For C64, when taking a screenshot in Vice it will be 384x271 pixels. 320x200 is the size within the border of the screen. Cropping it will produce the best image. 
+
+Vic-20 screenshots are usually larger, and cropping it to 320x200 might cut a lot of the screen from it. The game tool will try to first crop it to a larger size with the same aspect ratio as 320x200. If the vic-20 screenshot looks ok when added in the tool it's better to not crop it any further.  
+
+## Adding a game file
+Game files are not available on MobyGames.com so you need to get them elsewhere. You can add t64, d64, tap, crt, G64, prg and VSF files (or zipped versions of them). The preferred format is a Vice snapshot (VSF) where the game has been loaded to reduce loading time as much as possible. Most of the games in the database uses VSF files.
+
+## Running VICE without a game file
+You can launch VICE with the "VICE" button to start the emulator without any game loaded. It will be started with the settings defined in the System settings section. In this way you can control which emulator to run (C64 or Vic-20) in PAL or NTSC mode etc. In the emulator you can load a game and create a Vice snapshot (VSF) which then can be added to the game field. 
+
+As an option you can add a game file to the game field, then run it in Vice with the "Run Game" button and create a VSF file. Then you add the VSF in the game field before saving the game entry. 
