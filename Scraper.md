@@ -10,6 +10,6 @@ The genre information on the site is a bit different than the ones supported by 
 * "Simulation" -> "simulation"
 * "Sports" -> "sport"
 
-There is currently not possible to extend the supported genres in the carousel right now.
+It's not possible to extend the supported genres in the carousel.
 
 The description information is usually very lengthy, so after scraping you need to edit it. It’s also possible that the screenshots are in a different resolution than the optimal one (320x200). Press the yellow warning icon under the screenshots to automatically crop them if you like.
