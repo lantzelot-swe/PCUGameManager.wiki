@@ -5,4 +5,4 @@ With this tool you can select the games you want to use and export them to a fol
 You can also use the [Maxi game tool](https://megastyle.itch.io/thec64-game-tool) to view/run the games on PC if you like.
 
 
-Discussion forum for the Pcu Game Manager: [The C64 Community](https://thec64community.online/thread/603/pcu-game-manager-released-wip) 
+Discussion forum for the PCU Game Manager: [The C64 Community](https://thec64community.online/thread/603/pcu-game-manager-released-wip) 
