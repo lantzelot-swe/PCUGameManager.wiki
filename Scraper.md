@@ -3,7 +3,7 @@ Use the “Scrape..” button in the bottom left in the game details panel. You 
 There are three sites from where you can download game information: [MobyGames](https://www.mobygames.com), [Gamebase 64](http://gb64.com/) and [C64.com](http://www.c64.com/). The scraper needs to know from which web page to fetch information, so you need to provide the URL for the game you want to fetch information for. Follow the instructions in the scraper dialog to enter the URL and select which fields to scrape. Some games have many screenshots, the scraper will only download the first 6 screenshots to select from.
 
 ## MobyGames
-MobyGames have over 5000 C64 games and 45 VIC-20 games.
+MobyGames have over 5000 C64 games and 245 VIC-20 games.
 The genre information on the site is a bit different than the ones supported by the carousel. A mapping is done if possible in the following way:
 * "Adventure, Role-Playing (RPG)" -> "adventure"
 * "Racing / driving" -> "driving"
