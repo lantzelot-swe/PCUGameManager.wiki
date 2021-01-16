@@ -1,6 +1,6 @@
 Use the “Scrape..” button in the bottom left in the game details panel. You can scrape information for an existing game (useful if you want to update part of the information, e.g. screenshots) or when adding a new game.
 
-There are three sites from where you can download game information: [MobyGames](https://www.mobygames.com), [Gamebase 64](http://gb64.com/) and [C64.com](http://www.c64.com/). The scraper needs to know from which web page to fetch information, so you need to provide the URL for the game you want to fetch information for. Follow the instructions in the scraper dialog to select which fields to scrape. Some games have many screenshots, the scraper will only download the first 6 screenshots to select from.
+There are three sites from where you can download game information: [MobyGames](https://www.mobygames.com), [Gamebase 64](http://gb64.com/) and [C64.com](http://www.c64.com/). The scraper needs to know from which web page to fetch information, so you need to provide the URL for the game you want to fetch information for. Follow the instructions in the scraper dialog to enter the URL and select which fields to scrape. Some games have many screenshots, the scraper will only download the first 6 screenshots to select from.
 
 ## MobyGames
 MobyGames have over 5000 C64 games and 45 VIC-20 games.
