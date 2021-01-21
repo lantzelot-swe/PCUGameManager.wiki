@@ -1,4 +1,4 @@
-Creating custom carousel directories is easy, just select the games you want and export them. You can export into the following structure:
+Creating custom carousel directories is easy, just select the games you want in the export dialog and export them to a directory of your choice. You can export into the following structure:
 
  |-exportfolder
      |
@@ -7,4 +7,4 @@ Creating custom carousel directories is easy, just select the games you want and
          |-games
          |-screens
 
-or in a structure where each game is in a separate folder.
+or in a structure where the game files are in a separate folder.
