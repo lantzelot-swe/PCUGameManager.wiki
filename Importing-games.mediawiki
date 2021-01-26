@@ -7,3 +7,13 @@ It's easy to import already existing carousels into the database. The directory 
          |-covers
          |-games
          |-screens
+
+or a structure without the games subfolder:
+
+|-importfolder
+     |
+     |-covers
+     |-games
+     |-screens
+
+This follows the structure in which you can export games. When importing you can choose to overwrite or skip already existing entries in the database and if imported games shall be marked as favorites.
