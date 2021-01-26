@@ -10,7 +10,7 @@ It's easy to import already existing carousels into the database. The directory 
 
 or a structure without the games subfolder:
 
-|-importfolder
+ |-importfolder
      |
      |-covers
      |-games
