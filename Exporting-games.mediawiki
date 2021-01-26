@@ -16,3 +16,6 @@ or in a structure whithout the games subfolder:
      |-screens
 
 Exporting with a games subfolder makes it easy to use the [https://megastyle.itch.io/thec64-game-tool Maxi game tool] directly with the exported games. Put the Maxi game tool together with a Vice directory directly in the export folder and start it to run the games. The structure without the games subfolder is used by PCU.
+
+== Languages ==
+The description of the games can be in different languages. The exported tsg files will have all supported languages generated. If no text has been added in the game manager for a specific language the english text is used when generating the tsg file.
