@@ -7,4 +7,12 @@ Creating custom carousel directories is easy, just select the games you want in 
          |-games
          |-screens
 
-or in a structure where the game files are in a separate folder.
+or in a structure whithout the games subfolder:
+
+  |-exportfolder
+     |
+     |-covers
+     |-games
+     |-screens
+
+Exporting with a games subfolder makes it easy to use the Maxi Game tool directly with the exported games. Put the Maxi game tool together with a Vice directory directly in the export folder and start it to run the games. The structure without the games subfolder is used by PCU.
