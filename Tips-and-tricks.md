@@ -3,4 +3,5 @@
 * Use the "Config" fields for joystick configurations and system settings to copy/paste between games if you want the same settings. 
 * Use drag and drop for adding screenshots/covers you have locally on your computer.
 * Double-click on a game in the game list will run it in VICE.
+* All text fields support undo/redo (CTRL+Z and CTRL+Y)
 
