@@ -1,3 +1,5 @@
+== Import from a directory ==
+
 It's easy to import already existing carousels into the database. The directory selected for import must have the following structure:
 
 
@@ -17,3 +19,19 @@ or a structure without the games subfolder:
      |-screens
 
 This follows the structure in which you can export games. When importing you can choose to overwrite or skip already existing entries in the database and if imported games shall be marked as favorites.
+
+== Import from a Gamebase database ==
+If you have Gamebase64 or Gamebase Vic-20 installed on your computer you can import games directly from it. If you want to import individual games you can enter a search criteria that will match on game title. Use [https://support.microsoft.com/en-us/office/use-wildcards-in-queries-and-parameters-in-access-ec057a45-78b1-4d16-8c20-242cde582e0b Access windcards] for the search string.
+
+When importing the following rules are applied:
+*Game entries without any executable game file are skipped
+*The game file best suitable for the carousel is selected in the following order if there are several available:
+=== For Gamebase 64 ===
+#Easyflash cartridge
+#Cartridge
+#Default game file
+
+=== For Vic-20 ===
+#CART
+#Default game file
+#TAP
