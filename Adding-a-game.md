@@ -1,4 +1,4 @@
-A new game entry can be added by the "Add new game" menu option. The game must have a unique title, a cover image, screenshots and a game file before it can be saved in the database. 
+A new game entry can be added by the "Add new game" menu option. The game must have a title, at least one screenshot and a game file before it can be saved in the database. 
 
 The easiest way to get all game information is to use the scraper. Select from which site you want to scrape information from. Read more about the scraper [here](https://github.com/lantzelot-swe/PCUGameManager/wiki/Scraper).
 
