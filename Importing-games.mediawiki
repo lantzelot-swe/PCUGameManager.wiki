@@ -31,7 +31,7 @@ When importing the following rules are applied:
 #Cartridge
 #Default game file
 
-=== For Vic-20 ===
+=== For Gamebase Vic-20 ===
 #CART
 #Default game file
 #TAP
