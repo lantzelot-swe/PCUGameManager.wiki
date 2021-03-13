@@ -25,7 +25,7 @@ If you have Gamebase64 or Gamebase Vic-20 installed on your computer you can imp
 
 When importing the following rules are applied:
 *Game entries without any executable game file are skipped
-*The game file best suitable for the carousel is selected in the following order if there are several available:
+*The game file best suited for the carousel is selected in the following order if there are several available:
 === For Gamebase 64 ===
 #Easyflash cartridge
 #Cartridge
