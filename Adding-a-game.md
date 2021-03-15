@@ -21,3 +21,6 @@ You can add t64, d64, tap, crt, G64, prg and VSF files (or zipped versions of th
 You can launch VICE with the "VICE" button to start the emulator without any game loaded. It will be started with the settings defined in the System settings section. In this way you can control which emulator to run (C64 or Vic-20) in PAL or NTSC mode etc. In the emulator you can load a game and create a Vice snapshot (VSF) which then can be added to the game field. 
 
 As an option you can add a game file to the game field, then run it in Vice with the "Run Game" button and create a VSF file. Then you add the VSF in the game field before saving the game entry. 
+
+## The View tag field
+The field named "View tag" can be used when creating custom views to group games toghether that is hard to match on other fields. See [Game Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Game-views) for more information.
