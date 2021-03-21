@@ -23,4 +23,4 @@ You can launch VICE with the "VICE" button to start the emulator without any gam
 As an option you can add a game file to the game field, then run it in Vice with the "Run Game" button and create a VSF file. Then you add the VSF in the game field before saving the game entry. 
 
 ## The View tag field
-The field named "View tag" can be used when creating custom views to group games toghether that is hard to match on other fields. See [Game Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Game-views) for more information.
+The field named "View tag" can be used when creating custom gamelist views to group games toghether that is hard to match on other fields. See [Gamelist Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Gamelist-views) for more information.
