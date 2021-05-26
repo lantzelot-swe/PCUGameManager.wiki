@@ -1,4 +1,4 @@
-There are six gamelist views available by default: All games and Favorites 1-5. These cannot be edited or removed.
+There are eleven gamelist views available by default: All games and Favorites 1-10. These cannot be edited or removed.
 
 It is possible to create custom gamelist views by pressing the “...” button to the left of the gamelist view dropdown box. A gamelist view has a name and two sets of filters for different game fields.
 
@@ -12,4 +12,4 @@ In the UI there is a special field named "View tag" which can be used for creati
 **_Example:_** GB64 contains more that 1100 Boulder Dash clones. Many of those uses custom graphics. If you want to create a gamelist view for Boulder Dash games that only uses original graphics you can add a custom value to the View Tag field and create a filter that uses that. Mark all games with the same tag to have it shown in the gamelist view.
 
 ### Working with favorites ###
-There are five different favorite views where you can add any game you like. There are separate menu options in the "Edit" menu for tagging/un-tagging a game as a favorite (shortcuts are CTRL+F1, CTRL+F2 etc.). A game can only be tagged to one favorite gamelist view at a time. The favorite gamelist views are useful when you want to choose specific games manually for a carousel. Games marked as favorites will appear in other views also if the filters matches.
+There are ten different favorite views where you can add any game you like. There are separate menu options in the "Edit" menu for tagging/un-tagging a game as a favorite (shortcuts are CTRL+F1, CTRL+F2 etc.). A game can only be tagged to one favorite gamelist view at a time. The favorite gamelist views are useful when you want to choose specific games manually for a carousel. Games marked as favorites will appear in other views also if the filters matches.
