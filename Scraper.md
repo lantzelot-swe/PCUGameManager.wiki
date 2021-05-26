@@ -17,7 +17,7 @@ It's not possible to extend the supported genres in the carousel.
 The description information is usually very lengthy, so after scraping you need to edit it. It’s also possible that the screenshots are in a different resolution than the optimal one (320x200). Press the yellow warning icon under the screenshots to automatically crop them if you like.
 
 ## Gamebase 64
-Gamebase 64 currently have 26900 game entries. There is no game description or cover files available. The scraper will try to download the game file if available. For some games there are multiple disks, the scraper will only pick the first entry in the zip file and add that to the game file field. A mapping of the genres is done in the following way:
+Gamebase 64 currently have 28500 game entries. There is no game description or cover files available. The scraper will try to download the game file if available. For some games there are multiple disks, the scraper will only pick the first entry in the zip file and add that to the game file field. A mapping of the genres is done in the following way:
 
 * "Arcade / Adventure / Miscellaneous" -> "adventure"
 * "Racing / Driving" -> "driving"
