@@ -18,7 +18,7 @@ or a structure without the games subfolder:
      |-games
      |-screens
 
-This follows the structure in which you can export games. When importing you can choose to overwrite or skip already existing entries in the database and if imported games shall be marked as favorites.
+When importing you can choose to overwrite or skip already existing entries in the database and if imported games shall be marked as one of the 10 favorites.
 
 == Import from a Gamebase database ==
 If you have Gamebase64 or Gamebase Vic-20 installed on your computer you can import games directly from it. If you want to import individual games you can enter a search criteria that will match on game title. Use [https://support.microsoft.com/en-us/office/use-wildcards-in-queries-and-parameters-in-access-ec057a45-78b1-4d16-8c20-242cde582e0b Access windcards] for the search string.
