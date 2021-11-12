@@ -11,9 +11,9 @@ To add a new saved state, follow these steps:
 3. Also open the Vice menu: "Snapshot//Save/stop media file..." and create a png screenshot.
 4. In the game manager, pick the saved states slot you want to use and add the .vsf file you created in step 2 to the "Vice snapshot" field. You can drag and drop it or select the file by pressing "...".
 5. Also add the screenshot you took in step 3 (drag and drop or "..." for the screenshot area).
-6. Add an optional play time. (you can type directly or use arrow up/down to increase/decrease each field)
+6. Add an optional play time. (you can type directly or use arrow up/down to increase/decrease each field).
 7. Save the game to store the changes. 
 
 ## Play time
-When running in Vice from the Game manager there is nothing that keeps track of the play time in the same way as when you run it in TheC64. So you need to manually enter a play time if you want to keep track of that. It's optional, you don't have to enter anything, you can leave it at 00:00:00 if you like. 
+When running in Vice from the game manager there is nothing that keeps track of the play time in the same way as when you run it in TheC64. So you need to manually enter a play time if you want to keep track of that. It's optional, you don't have to enter anything, you can leave it at 00:00:00 if you like. 
  
