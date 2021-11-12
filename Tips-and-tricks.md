@@ -5,4 +5,5 @@
 * Use drag and drop for adding screenshots/covers you have locally on your computer.
 * Double-click on a game in the game list will run it in VICE.
 * All text fields support undo/redo (CTRL+Z and CTRL+Y)
+* Add "basic" to the config field for system settings to create an entry without a game file. No game file is required when saving if basic is added to the config field. This is useful for creating title entries for different carousels.
 
