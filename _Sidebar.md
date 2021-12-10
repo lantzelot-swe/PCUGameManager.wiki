@@ -7,5 +7,5 @@
   * [Adding a game](https://github.com/lantzelot-swe/PCUGameManager/wiki/Adding-a-game)
   * [Saved states management](https://github.com/lantzelot-swe/PCUGameManager/wiki/Saved-states-management) 
   * [Scraper](https://github.com/lantzelot-swe/PCUGameManager/wiki/Scraper)
-  * [Intalling PCUAE](https://github.com/lantzelot-swe/PCUGameManager/wiki/Installing-PCUAE) 
+  * [Installing PCUAE](https://github.com/lantzelot-swe/PCUGameManager/wiki/Installing-PCUAE) 
   * [Tips and tricks](https://github.com/lantzelot-swe/PCUGameManager/wiki/Tips-and-tricks)
