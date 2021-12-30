@@ -1,4 +1,4 @@
-* [PCU Game manager](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
+* [PCUAE manager](https://github.com/lantzelot-swe/PCUGameManager/wiki/)
   * [Files and folder structure](https://github.com/lantzelot-swe/PCUGameManager/wiki/Files-and-folder-structure)
   * [Database management](https://github.com/lantzelot-swe/PCUGameManager/wiki/Database-management)
   * [Gamelist Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Gamelist-Views)
