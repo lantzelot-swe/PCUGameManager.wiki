@@ -13,3 +13,7 @@ In the UI there is a special field named "View tag" which can be used for creati
 
 ### Working with favorites ###
 There are ten different favorite views where you can add any game you like. There are separate menu options in the "Edit" menu for tagging/un-tagging a game as a favorite (shortcuts are CTRL+F1, CTRL+F2 etc.). A game can only be tagged to one favorite gamelist view at a time. The favorite gamelist views are useful when you want to choose specific games manually for a carousel. Games marked as favorites will appear in other views also if the filters match.
+
+### Gamelist info slots ### 
+You can create info slots for a gamelist view with the "Add info slot for current view" menu option in the File menu. An info slot is like a title for the carousel which lists the most important shortcut keys for PCUAE. An info slot is only shown for the gamelist view it is created for. You can customize it in any way you like. When adding a custom screenshot to an info slot you can choose to include the info slot title as an overlay if you like.
+An info slot is identified by the manager by the View tag field. It looks for the value "GIS:\<gamelistviewId\>". Removing this tag will make the Manager treat the info slot as any other game entry. 
