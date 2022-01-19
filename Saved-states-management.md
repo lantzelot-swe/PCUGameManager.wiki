@@ -2,6 +2,10 @@ The carousel supports 4 save slots for each game, it takes a snapshot of the cur
 
 Saved states are included when you take a backup of the database through the "Tools//backup database" menu option.
 
+## Configuring saved states version
+ Different versions of the Carousel adds the saved states in different folders. There are two options available: 1.3.2 and earlier and 1.5.2 and later. You have to choose which version of the Carousel you want the manager to read the saved states for. Only saved states for one carousel version at a time is shown for the games in the gamelist views.
+The version that the Manager uses is configured in the "File/Preferences..." dialog. The version it currently reads saved states for is shown on the "Saved States" tab in the UI. It is possible to convert saved states saved with the 1.3.2 Carousel to the 1.5.2 version with the menu option "Tools/Convert Saved states..."
+
 ## Editing saved states
 In the PCUAE manager you can add new saved states or edit existing ones for a specific game. You can also run an existing saved state in Vice. Each saved state contains a Vice snapshot file (.vsf), a screenshot file (.png) and a small info file that keeps track of the play time (.mta). 
 
