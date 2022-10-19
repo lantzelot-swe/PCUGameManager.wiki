@@ -1,25 +1,18 @@
 == Import from a directory ==
 
-It's easy to import already existing carousels into the database. The directory selected for import must have the following structure:
+It's easy to import already existing carousels into the database. You can choose an individual folder or a folder containing multiple carousels. Each carousel must have the following structure :
 
 
- |-importfolder
-     |
-     |-games
-         |-covers
-         |-games
-         |-screens
+ |-myCarousel
+      |-covers
+      |-games
+      |-screens
 
-or a structure without the games subfolder:
 
- |-importfolder
-     |
-     |-covers
-     |-games
-     |-screens
+When importing you can choose to create game views for each imported folder automatically, or use more specific settings like overwrite or skip already existing entries in the database and if imported games shall be marked as one of the 10 favorites.
 
-When importing you can choose to overwrite or skip already existing entries in the database and if imported games shall be marked as one of the 10 favorites.
-
+If you choose to create game views from the carousel folders all games will be imported as duplicates to the database, and the games for each folder is marked with a view tag. A game view is created (named after the folder) that filters on the view tag. If there already is a game view with a corresponding name in the database a new view is created with the same name but with an index number at the end. Favorites folders are identified and the games are automatically marked as favorite.
+  
 == Import from a Gamebase database ==
 If you have Gamebase64 or Gamebase Vic-20 installed on your computer you can import games directly from it. If you want to import individual games you can enter a search criteria that will match on game title. Use [https://support.microsoft.com/en-us/office/use-wildcards-in-queries-and-parameters-in-access-ec057a45-78b1-4d16-8c20-242cde582e0b Access windcards] for the search string.
 
