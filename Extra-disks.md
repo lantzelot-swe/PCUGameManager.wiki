@@ -1,0 +1,1 @@
+You can add extra disks (up to a total of 6 disks) for a game in the game manager. 
