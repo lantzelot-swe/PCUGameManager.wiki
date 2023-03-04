@@ -7,6 +7,6 @@ A backup folder is also created when a backup of the database is created. Each b
 The file pcusb.log contains debug logging and is useful to include when reporting bugs.
 
 ## Upgrading to a later version
-From version 2.0.0 of the manager updates will be donwloaded and installed automatically, a check for new versions are performed at each start. 
+From version 2.0.0 of the manager updates will be downloaded and installed automatically, a check for a new version is performed at each start. 
 
 For older versions the main application executable can be downloaded from [here](https://github.com/lantzelot-swe/PCUGameManager/releases). It's only the exe file that needs to be replaced when upgrading the application.
