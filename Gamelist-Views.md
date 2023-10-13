@@ -1,8 +1,10 @@
-There are eleven gamelist views available by default: All games and Favorites 1-10. The number of favorites gamelists to use can be configured in the preferences (File/Preferences... menu item).
+There are eleven gamelist views available by default: "All games" and Favorites 1-10. The number of favorites gamelists to use can be configured in the preferences (File/Preferences... menu item).
 
-It is possible to create custom gamelist views by pressing the “...” button to the left of the gamelist view dropdown box. A gamelist view has a name and two sets of filters for different game fields.
+To manage the gamelist views, press the "..." button to the left of the gamelist view dropdown box:
 
-The first set includes filters that must match, the second set contains filters where at least one must match. This corresponds to AND and OR conditions for the db query that is generated for the view.
+![image](https://github.com/lantzelot-swe/PCUGameManager/assets/75668734/45145b87-1fd3-42b1-b40b-f4bff068e7aa)
+
+A gamelist view has a name and two sets of filters for different game fields. The first set includes filters that must match, the second set contains filters where at least one must match. This corresponds to AND and OR conditions for the db query that is generated for the view.
 
 **_Example:_** To create a gamelist view that lists all C64 games where title starts with “a” or “b” you create a filter “System contains text 64” in the “must match” set and two filters “title begins with text a” and “title begins with text b” in the "any" filter set.
 
