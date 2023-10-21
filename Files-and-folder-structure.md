@@ -10,3 +10,6 @@ The file pcusb.log contains debug logging and is useful to include when reportin
 From version 2.0.0 of the manager updates will be downloaded and installed automatically, a check for a new version is performed at each start. 
 
 For older versions the main application executable can be downloaded from [here](https://github.com/lantzelot-swe/PCUGameManager/releases). It's only the exe file that needs to be replaced when upgrading the application.
+
+## Create an empty copy of the manager
+If you want to create a clean, empty version of the manager you can copy the folders "jre" and "vice" and the file PCUAEManager.exe to a new folder. Just start the manager in the new folder and you get an empty instance you can fill with games.
