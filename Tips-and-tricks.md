@@ -7,4 +7,5 @@
 * All text fields support undo/redo (CTRL+Z and CTRL+Y)
 * Add "basic" to the config field for system settings to create an entry without a game file. No game file is required when saving if basic is added to the config field. This is useful for creating title entries for different carousels.
 * Some options can be configured in the preferences (File/Preferences... menu item), including if checks for new versions of the manager and PCUAE shall be done at startup and the number of favorites gamelist views to use.
+* If you want to create a clean, empty version of the manager you can copy the folders "jre" and "vice" and the file PCUAEManager.exe to a new folder. Just start the manager in the new folder and you get an empty instance you can fill with games.
 
