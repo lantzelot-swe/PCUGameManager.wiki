@@ -5,6 +5,7 @@
   * [Importing games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Importing-games)
   * [Exporting games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Exporting-games)
   * [Adding a game](https://github.com/lantzelot-swe/PCUGameManager/wiki/Adding-a-game)
+  * [Controller configuration](https://github.com/lantzelot-swe/PCUGameManager/wiki/Controller-configuration)
   * [Saved states management](https://github.com/lantzelot-swe/PCUGameManager/wiki/Saved-states-management) 
   * [Extra disks](https://github.com/lantzelot-swe/PCUGameManager/wiki/extra-disks) 
   * [Scraper](https://github.com/lantzelot-swe/PCUGameManager/wiki/Scraper)
