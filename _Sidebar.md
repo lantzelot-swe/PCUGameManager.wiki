@@ -2,6 +2,7 @@
   * [Files and folder structure](https://github.com/lantzelot-swe/PCUGameManager/wiki/Files-and-folder-structure)
   * [Database management](https://github.com/lantzelot-swe/PCUGameManager/wiki/Database-management)
   * [Gamelist Views](https://github.com/lantzelot-swe/PCUGameManager/wiki/Gamelist-Views)
+  * [Carousel Preview](https://github.com/lantzelot-swe/PCUGameManager/wiki/Carousel-Preview)
   * [Importing games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Importing-games)
   * [Exporting games](https://github.com/lantzelot-swe/PCUGameManager/wiki/Exporting-games)
   * [Adding a game](https://github.com/lantzelot-swe/PCUGameManager/wiki/Adding-a-game)
