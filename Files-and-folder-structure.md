@@ -1,4 +1,4 @@
-PCUGameManager holds game information in one or several SQLite databases. The "databases" folder contains subfolders for each database. Each database folder contains the database file named "pcusb.db". Covers, screenshots and game files are in the "covers", "screens" and "games" folders. The "saves" folder contains saved states and the "extradisks" folder contains additional disk images. 
+PCUAE Manager holds game information in one or several SQLite databases. The "databases" folder contains subfolders for each database. Each database folder contains the database file named "pcusb.db". Covers, screenshots and game files are in the "covers", "screens" and "games" folders. The "saves" folder contains saved states and the "extradisks" folder contains additional disk images. 
 
 The "jre" folder contains a JRE (Java Runtime Environment) which is needed to run the application. The "vice" folder contains the Vice emulator (C64 and Vic20) and is used when running games.
 
