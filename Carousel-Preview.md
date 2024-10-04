@@ -6,7 +6,7 @@ The Carousel is synchronized with the game list in the main window, choosing a g
 
 The Carousel might not be an exact match on how it will look on TheC64, but it is pretty accurate. Too long texts for title, author and Composer will be shown with "..." in the Preview, on the real Carousel it will be wrapped on a new line instead.
 
-The preview dialog can only be shown if there are 10 games or more in the currently selected gamelist view.
+The preview window can only be shown if there are 10 games or more in the currently selected gamelist view.
 
  
 
